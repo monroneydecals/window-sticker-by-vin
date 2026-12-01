@@ -1,2 +1,4 @@
 GitHub Pages project: window-sticker-by-vin
 Upload extracted contents to the configured publishing root, including .nojekyll. Keep all index.html files in place. Navigation, canonical and sitemap use directory URLs. GitHub Pages cannot enforce a server-side 301 for index.html with static files alone. Project robots.txt is not host-root robots.txt; if you control monroneydecals.github.io root site, add the sitemap directive there without overwriting existing rules. Live verification pending.
+
+LocalBusiness replaces Organization throughout the graph (same entity ID). FAQPage markup removed; visible FAQ content retained. Business details supplied by client; physical business eligibility and live validator results not independently confirmed.
