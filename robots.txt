@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://monroneydecals.github.io/window-sticker-by-vin/sitemap.xml
